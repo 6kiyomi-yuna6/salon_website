@@ -50,7 +50,6 @@ export function Hero() {
           loop
           playsInline
           preload="auto"
-          fetchPriority="high"
           aria-label="Cinematic salon atmosphere"
         />
       </div>
