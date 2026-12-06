@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.tsbuildinfo
+hero_section.mp4
+facial.mp4
+hair spa.mp4
+nail spa.mp4

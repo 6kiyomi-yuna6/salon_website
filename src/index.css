@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --color-ivory: #fff7f2;
+  --color-blush: #f4d9d9;
+  --color-coral: #e9b9b2;
+  --color-rose: #c98f91;
+  --color-champagne: #e8d6c5;
+  --color-mauve: #a98491;
+  --color-plum: #49303d;
+  --color-espresso: #332522;
+  --color-charcoal: #30272a;
+  --color-gold: #c4a07a;
+  --color-nude: #e9b9b2;
+  --color-taupe: #5a454c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff7f2;
+  color: #30272a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c98f91;
+  color: #fff7f2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.editorial-num {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.08em;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, #c4a07a, transparent);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #c4a07a;
+  outline-offset: 3px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(40px);
+  }
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulse-ring {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+}
+
+.bg-grad-ivory-blush {
+  background: linear-gradient(180deg, #fff7f2 0%, #f4d9d9 48%, #e8d6c5 100%);
+}
+
+.bg-grad-coral-rose {
+  background: linear-gradient(145deg, #e9b9b2 0%, #c98f91 100%);
+}
+
+.bg-grad-ivory-mauve {
+  background: linear-gradient(180deg, #fff7f2 0%, #f4d9d9 42%, #d7b6bd 100%);
+}
+
+.bg-grad-plum-espresso {
+  background: linear-gradient(180deg, #49303d 0%, #332522 100%);
+}
+
+.bg-grad-hair {
+  background: linear-gradient(165deg, #fff7f2 0%, #f6e6dc 38%, #e8d6c5 72%, #f4d9d9 100%);
+}
+
+.bg-grad-skin {
+  background: linear-gradient(180deg, #fff7f2 0%, #f8e8e4 40%, #f4d9d9 100%);
+}
+
+.bg-grad-nail {
+  background: linear-gradient(160deg, #f4d9d9 0%, #e9b9b2 36%, #c98f91 78%, #a98491 100%);
+}
+
+.bg-grad-why {
+  background: linear-gradient(180deg, #f4d9d9 0%, #fff7f2 32%, #e8d6c5 100%);
+}
+
+.bg-grad-booking {
+  background:
+    radial-gradient(ellipse at 18% 12%, rgba(233, 185, 178, 0.38), transparent 52%),
+    radial-gradient(ellipse at 88% 80%, rgba(201, 143, 145, 0.32), transparent 48%),
+    linear-gradient(155deg, #49303d 0%, #5a3844 42%, #332522 100%);
+}
+
+.section-blend {
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 96px;
+  z-index: 2;
+}
+
+.section-blend-top {
+  top: 0;
+}
+
+.section-blend-bottom {
+  bottom: 0;
+}
+
+.luxe-field {
+  width: 100%;
+  appearance: none;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(73, 48, 61, 0.16);
+  background: rgba(255, 247, 242, 0.78);
+  color: #332522;
+  padding: 0.9rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background-color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.luxe-field::placeholder {
+  color: #8a6f78;
+}
+
+.luxe-field:hover {
+  border-color: rgba(201, 143, 145, 0.55);
+}
+
+.luxe-field:focus {
+  outline: none;
+  border-color: #c98f91;
+  background: #fff7f2;
+  box-shadow: 0 0 0 4px rgba(233, 185, 178, 0.35);
+}
+
+.luxe-field[aria-invalid="true"] {
+  border-color: #8a3b48;
+  box-shadow: 0 0 0 4px rgba(138, 59, 72, 0.12);
+}
+
+select.luxe-field {
+  background-image: linear-gradient(45deg, transparent 50%, #49303d 50%),
+    linear-gradient(135deg, #49303d 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) 50%,
+    calc(100% - 12px) 50%;
+  background-size:
+    6px 6px,
+    6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 2.4rem;
+}
+
+textarea.luxe-field {
+  min-height: 7.5rem;
+  resize: vertical;
+}
+
+input[type="date"].luxe-field::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+  filter: sepia(0.4) saturate(0.6);
+}
+
+.btn-luxe {
+  background-image: linear-gradient(120deg, #e9b9b2 0%, #c98f91 48%, #c4a07a 100%);
+  background-size: 180% 180%;
+  color: #332522;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    background-position 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.btn-luxe:hover {
+  background-position: 100% 50%;
+}
+
+.video-frame {
+  isolation: isolate;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.video-frame video {
+  display: block;
+  transform: translateZ(0);
+}
